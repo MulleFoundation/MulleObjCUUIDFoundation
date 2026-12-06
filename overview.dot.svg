@@ -34,7 +34,7 @@
 <g id="node3" class="node">
 <title>uuid4</title>
 <g id="a_node3"><a xlink:href="https://github.com/MulleFoundation/uuid4" xlink:title="uuid4">
-<polygon fill="lightgrey" stroke="black" points="285.75,-36 229.25,-36 229.25,0 285.75,0 285.75,-36"/>
+<polygon fill="yellow" stroke="black" points="285.75,-36 229.25,-36 229.25,0 285.75,0 285.75,-36"/>
 <text xml:space="preserve" text-anchor="middle" x="257.5" y="-13.32" font-family="Times,serif" font-size="14.00">uuid4</text>
 </a>
 </g>
