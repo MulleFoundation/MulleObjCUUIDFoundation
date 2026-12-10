@@ -2,15 +2,7 @@
 
 
 
-
-
-
-
-
-
-
-* rename the mulle-objc-list dependency to mulle-objc-tools in clib.json and sourcetree configs
-* make dependency/include propagation transitive for `add_subdirectory` and `find_package` consumers
+* Correct broken mulle-sde links in README to point to https://mulle-sde.github.io/
 
 ### 0.0.10
 
