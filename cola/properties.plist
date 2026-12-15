@@ -10,7 +10,6 @@
       repo="MulleObjCUUIDFoundation";
       homepage="https://github.com/MulleFoundation/MulleObjCUUIDFoundation";
       license="BSD-3-Clause";
-      version="0.0.12";
    };
    dependencies =
    (
